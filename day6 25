@@ -1,0 +1,33 @@
+#include <stdio.h>
+
+struct Student
+{
+    int rollno;
+    char name[50];
+    float mark;
+};
+
+int main()
+{
+    struct Student s;
+    struct Student *p;
+
+    p = &s;
+
+    printf("Enter roll number: ");
+    scanf("%d", &p->rollno);
+
+    printf("Enter name: ");
+    scanf("%49s", p->name);
+
+    printf("Enter mark: ");
+    scanf("%f", &p->mark);
+
+    printf("\nStudent Details\n");
+
+    printf("Roll Number = %d", p->rollno);
+    printf("\nName = %s", p->name);
+    printf("\nMark = %.2f", p->mark);
+
+    return 0;
+}
